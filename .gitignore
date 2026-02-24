@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.env
+.env_alex
+.env.local
+.env*.local
+*.tfstate*
+.terraform/
+terraform.tfvars
+node_modules/
+.next/
+*.zip
+lambda_package/
+.venv/

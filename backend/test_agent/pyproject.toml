@@ -1,0 +1,14 @@
+[project]
+name = "test_agent"
+version = "0.1.0"
+description = "A test agent for validation"
+requires-python = ">=3.11"
+dependencies = [
+    "boto3>=1.42.0",
+    "openai-agents>=0.1.0",
+    "litellm>=1.0.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"

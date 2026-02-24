@@ -1,0 +1,18 @@
+version: '1.0'
+agents:
+  orchestrator:
+    display_name: Orchestrator Agent
+    description: Coordinates specialist agents via Lambda invocations
+    dependencies: []
+    use_tools: true
+    use_structured_outputs: false
+    memory_size: 512
+    timeout: 300
+  test_agent:
+    display_name: Test Agent
+    description: A test agent for validation
+    dependencies: []
+    use_tools: true
+    use_structured_outputs: false
+    memory_size: 512
+    timeout: 300
